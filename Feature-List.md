@@ -36,7 +36,7 @@ _Please note: users are not 1 of your 4 features, but are required for the proje
 * Logged in users can remove their own like from songs
 * Liking a song will automatically add it to the user's "Liked Songs" playlist
 
-## Bonus Features
+# Bonus Features
 
 ## 5. Bonus Features
 
