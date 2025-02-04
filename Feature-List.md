@@ -7,9 +7,8 @@ _Please note: users are not 1 of your 4 features, but are required for the proje
 
 * Users can sign up, log in, & log out
 * Users can use a demo log in to try the site
-* Users can't use certain features without logging in (like fauxtweeting & fauxliking posts)
-* Logged in users are directed to their profile page which displays their fauxtweets
-* Logged out users are directed to a page displaying several recent fauxtweets
+* Users can't use certain features without logging in (like posting songs & albums, liking songs, & creating playlists)
+* Logged in & logged out users are directed to the landing page
 
 ## 1. Songs
 
@@ -28,7 +27,7 @@ _Please note: users are not 1 of your 4 features, but are required for the proje
 
 * Logged in users can add songs to their playlists
 * Logged in users can edit & delete their own playlists
-* All users will have a "Liked Songs" playlist by default that they cannot delete
+* Logged in users will have a "Liked Songs" playlist by default that they cannot delete
 * Playlists will not be visible to other users
 
 ## 4. Likes
@@ -41,6 +40,6 @@ _Please note: users are not 1 of your 4 features, but are required for the proje
 
 ## 5. Bonus Features
 
-* Change post-login page from landing page to page listing user's playlists
+* Logged in users are directed to their profile page which displays their playlists
 * Logged in users can search for songs to add to their playlists from the playlist's page
 * Users can search for songs from a search bar in the navigation bar 
