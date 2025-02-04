@@ -1,4 +1,4 @@
-## 📌 Songs
+## 🎶 Songs
 
 ### 🔍 Viewing Songs
 **As a registered/unregistered user, I want to be able to view all songs available on the platform.**  
