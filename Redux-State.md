@@ -8,6 +8,7 @@
             "id": 1,
             "username": "Mehwish",
             "email": "mehwish@example.com",
+             "artist_name":  "mehwish hanif",
             "songIds": [101, 102],        // Songs uploaded by the user
             "albumIds": [201],       // Albums created by the user
             "playlistIds": [301, 302], // Playlists created by the user
