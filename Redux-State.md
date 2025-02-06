@@ -8,7 +8,7 @@
             "id": 1,
             "username": "Mehwish",
             "email": "mehwish@example.com",
-            "songIds": [101],        // Songs uploaded by the user
+            "songIds": [101, 102],        // Songs uploaded by the user
             "albumIds": [201],       // Albums created by the user
             "playlistIds": [301, 302], // Playlists created by the user
             "likedSongIds": [101]    // Songs liked by the user
@@ -38,7 +38,7 @@
             "image_url": "/albums/albumX.jpg",
             "release_year": 2020,
             "lyrics": "sample lyrics",
-            "user_id": 2
+            "user_id": 1
         },
         "103": {
             "id": 103,
