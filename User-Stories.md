@@ -24,9 +24,9 @@
 
 **When I open the upload song modal:**
 - I would like to be able to upload an audio file, enter a title, enter a duration, enter lyrics, enter a release year, select a genre, enter a cover image URL, and upload an audio file for my song.
-- Upon submitting, I would like the song to appear in the list of all available songs, and I would like to be redirected to the song's details page.
+- Upon submission, I would like the song to appear in the list of all available songs, and I would like to be redirected to the song's details page.
 
-**When I enter invalid data while uploading:**
+**When I enter invalid data while uploading my song:**
 - I would like the website to inform me of any validation errors (e.g., missing title, unsupported file type).
 - I would like my entries to remain populated in the form so I don't have to re-enter them.
 
@@ -37,9 +37,9 @@
 - I would like to see a menu button that opens a dropdown menu with an option to edit my song.
 - When I click the option to edit my song, a modal will open.
 - I would like to be able to edit the song's title, duration, lyrics, release year, genre, cover image, and/or audio file.
-- After editing, I would like my changes to immediately reflect in the list of all available songs and in the song's details page.
+- Upon submission, I would like my changes to immediately reflect in the list of all available songs and in the song's details page, and I would like to be redirected to the song's details page.
 
-**When I enter invalid data while editing:**
+**When I enter invalid data while editing my song:**
 - I would like the website to inform me of any validation errors (e.g., unsupported file type).
 - I would like my entries to remain populated in the form so I don't have to re-enter them.
 
@@ -47,7 +47,7 @@
 **As a registered user, I want to be able to delete my uploaded songs.**  
 
 **When I visit the details page of one of my uploaded songs:**
-- I would like to see a menu button that opens a dropdown menu with an option to delete my song.
+- I would like to see a menu button in the song's table row that opens a dropdown menu with an option to delete my song.
 - When I click the option to delete my song, a modal will open.
 - I would like the website to ask for confirmation before I delete my song.
 - Once deleted, I expect the song to be removed from my list and from the platform.
@@ -78,9 +78,9 @@
 
 **When I open the add album modal:**
 - I would like to be able to enter a title, cover image URL, and release year for my album.
-- Upon submitting, I would like the album to appear in the list of all available albums, and I would like to be redirected to the album's details page.
+- Upon submission, I would like the album to appear in the list of all available albums, and I would like to be redirected to the album's details page.
 
-**When I enter invalid data while uploading:**
+**When I enter invalid data while creating my album:**
 - I would like the website to inform me of any validation errors (e.g., missing title, unsupported file type).
 - I would like my entries to remain populated in the form so I don't have to re-enter them.
 
@@ -91,10 +91,10 @@
 - I would like to see a menu button below my album's cover image that opens a dropdown menu with an option to edit my album.
 - When I click the option to edit my album, a modal will open.
 - I would like to be able to edit the album's title, cover image, and release year.
-- After updating, I would like my changes to immediately reflect in my album list.
+- Upon submission, I would like my changes to immediately reflect in the list of all available albums and in the album's details page, and I would like to be redirected to the album's details page.
 
-**When I enter invalid data while editing:**
-- I would like the website to inform me of any validation errors.
+**When I enter invalid data while editing my album:**
+- I would like the website to inform me of any validation errors (e.g., unsupported file type).
 - I would like my entries to remain populated in the form so I don't have to re-enter them.
 
 ### ➕ Adding Songs to an Album
@@ -110,7 +110,7 @@
 
 **When I visit the details page of one of my albums:**
 - I would like to see a menu button next to each song in my album that opens a dropdown menu with an option to delete my song.
-- When I click the option to delete my song, the song should no longer be part of the album but should still exist in my uploaded songs list.
+- When I delete my song, the song should no longer be part of the album but should still exist in my uploaded songs list.
 
 ### 🗑️ Deleting Albums
 **As a registered user, I want to be able to delete my albums.**
@@ -167,9 +167,9 @@
 
 **When I open the create playlist modal:**
 - I would like to be able to enter a title, description, and cover image URL for my playlist.
-- Upon submitting, I would like the playlist to appear in my list of playlists, and I would like to be redirected to the album's details page.
+- Upon submission, I would like the playlist to appear in my list of playlists, and I would like to be redirected to the playlist's details page.
 
-**When I enter invalid data while uploading:**
+**When I enter invalid data while creating my playlist:**
 - I would like the website to inform me of any validation errors (e.g., missing title, unsupported file type).
 - I would like my entries to remain populated in the form so I don't have to re-enter them.
 
@@ -177,32 +177,30 @@
 **As a registered user, I want to be able to edit my playlists.**
 
 **When I visit the details page of one of my playlists:**
-- I would like to see a menu button below my album's cover image that opens a dropdown menu with an option to edit my album.
-- When I click the option to edit my album, a modal will open.
-- I would like to be able to edit the album's title, cover image, and release year.
-- After updating, I would like my changes to immediately reflect in my album list.
+- I would like to see a menu button below my playlist's cover image that opens a dropdown menu with an option to edit my playlist.
+- When I click the option to edit my playlist, a modal will open.
+- I would like to be able to edit the playlist's title, description, and cover image URL.
+- Upon submission, I would like my changes to immediately reflect in my list of playlists and in the playlist's details page, and I would like to be redirected to the playlist's details page.
 
-**When I enter invalid data while editing:**
-- I would like the website to inform me of any validation errors.
+**When I enter invalid data while editing my playlist:**
+- I would like the website to inform me of any validation errors (e.g., unsupported file type).
 - I would like my entries to remain populated in the form so I don't have to re-enter them.
 
 ### ➕ Adding a Song to a Playlist
 **As a registered user, I want to be able to add songs to my playlists.**  
 
-**When I visit the details page of a song or album: or viewing a playlist:**
-- I would like to see a menu button next to each song that opens a dropdown menu with an option to add the song to one of my playlists.
+**When I visit the details page of a song or album:**
+- I would like to see a menu button in the song's table row that opens a dropdown menu with an option to add the song to one of my playlists.
 - When I click the option to add the song to one of my playlists, a modal will open.
-- Once a song is added, the playlist should update in real-time.
+- Once a song is added, my playlist should update in real-time.
 
 **When I open the add to playlist modal:**
-- I would like to see a dropdown menu that contains a list of all of my playlists.
-- I can select a playlist in this list to which the song will be added.
-- Upon submitting, I would like the song to immediately appear in the playlist I selected.
+- I would like to see a dropdown menu that contains a list of all of my playlists that do not include this song.
+- Upon submission, I would like the song to immediately appear in the playlist I selected.
 
 ### ❌ Removing a Song from a Playlist
 **As a registered and logged-in user, I want to be able to remove songs from my playlists.**  
 
-**When I am viewing a playlist:**
-- I would like to see a remove button next to each song.
-- When I remove a song, it should disappear from the playlist but remain in the library.
-- So that I can update my playlists easily.
+**When I visit the details page of one of my playlists:**
+- I would like to see a menu button in each song's table row that opens a dropdown menu with an option to remove the song from my playlist.
+- When I remove a song, the song should no longer be part of my playlist but should still exist in the list of all available songs.
