@@ -1,129 +1,203 @@
 ## 🎶 Songs
 
 ### 🔍 Viewing Songs
-**As a registered/unregistered user, I want to be able to view all songs available on the platform.**  
+**As a registered or unregistered user, I want to be able to view all songs available on the platform.**
 
-**When I visit the homepage or the songs page:**
-- I would like to see a list of all available songs with their title, artist, and genre.
-- So that I can browse new music easily.
+**When I visit the homepage:**
+- I would like to see a list of all available songs with their cover image, title, and artist name.
+- As a registered user, I want to see my library of songs in a sidebar aligned to the left side of the page.
+- The sidebar will include the cover image and title for each song in my library.
+- As an unregistered user, I want to see a prompt for adding songs in a sidebar aligned to the left side of the page.
+- I would like to be able to click on a song to view its details.
+
+**When I visit the details page of a song:**
+- I would like to be able to see the song's cover image, title, artist name, release year, duration, and lyrics near the top of the page.
+- I would like to be able to see the song's title, artist, like button (if I am a registered user), and duration in a table below its lyrics.
+- I would like to be able to play the song from its details page.
 
 ### 📤 Uploading Songs
-**As a registered and logged-in user, I want to be able to upload songs to the platform.**  
+**As a registered user, I want to be able to upload songs to the platform.**
 
-**When I visit the song upload page:**
-- I would like to be able to upload an audio file, enter a title, and select a genre.
-- Upon submitting, I would like the song to appear in my uploaded songs list.
-- So that I can share my music with other users.
+**When I visit the homepage:**
+- I would like to see a sidebar aligned to the left side of the page that allows me to click a button to upload a song.
+- When I click this button, a modal will open.
+
+**When I open the upload song modal:**
+- I would like to be able to upload an audio file, enter a title, enter a duration, enter lyrics, enter a release year, select a genre, enter a cover image URL, and upload an audio file for my song.
+- Upon submitting, I would like the song to appear in the list of all available songs, and I would like to be redirected to the song's details page.
 
 **When I enter invalid data while uploading:**
 - I would like the website to inform me of any validation errors (e.g., missing title, unsupported file type).
-- I would like my valid entries to be repopulated in the form so I don’t have to re-enter them.
-- So that I can correct my mistakes and re-upload easily.
+- I would like my entries to remain populated in the form so I don't have to re-enter them.
 
-### ✏️ Updating Songs
-**As a registered and logged-in user, I want to be able to update my uploaded songs.**  
+### ✏️ Editing Songs
+**As a registered user, I want to be able to edit my uploaded songs.**
 
-**When I visit my uploaded songs list:**
-- I would like to see an edit button next to my songs.
-- I would like to be able to update the song title, genre, or replace the audio file.
-- After updating, I would like my changes to immediately reflect in my song list.
-- So that I can modify my content whenever necessary.
+**When I visit the details page of one of my uploaded songs:**
+- I would like to see a menu button that opens a dropdown menu with an option to edit my song.
+- When I click the option to edit my song, a modal will open.
+- I would like to be able to edit the song's title, duration, lyrics, release year, genre, cover image, and/or audio file.
+- After editing, I would like my changes to immediately reflect in the list of all available songs and in the song's details page.
 
 **When I enter invalid data while editing:**
-- I would like the website to show validation errors and keep my valid inputs.
-- So that I can easily fix mistakes without re-entering everything.
+- I would like the website to inform me of any validation errors (e.g., unsupported file type).
+- I would like my entries to remain populated in the form so I don't have to re-enter them.
 
 ### ❌ Deleting Songs
-**As a registered and logged-in user, I want to be able to delete my uploaded songs.**  
+**As a registered user, I want to be able to delete my uploaded songs.**  
 
-**When I visit my uploaded songs list:**
-- I would like to see a delete button next to each song I uploaded.
-- I would like the system to ask for confirmation before deleting a song.
+**When I visit the details page of one of my uploaded songs:**
+- I would like to see a menu button that opens a dropdown menu with an option to delete my song.
+- When I click the option to delete my song, a modal will open.
+- I would like the website to ask for confirmation before I delete my song.
 - Once deleted, I expect the song to be removed from my list and from the platform.
-- So that I can manage my music library efficiently.
 
 ## 🎼 Albums
 
 ### 🔍 Viewing Albums
-**As a registered or unregistered user, I want to be able to view albums created by users.**  
+**As a registered or unregistered user, I want to be able to view all albums available on the platform.**  
 
-**When I visit the albums page:**
-- I would like to see a list of albums with cover images, titles, and artists.
-- I would like to be able to click on an album to see its songs.
-- So that I can browse and listen to curated collections of music.
+**When I visit the homepage:**
+- I would like to see a list of all available albums with their cover image, title, and artist.
+- As a registered user, I want to see my library of albums in a sidebar aligned to the left side of the page.
+- The sidebar will include the cover image and title for each album in my library.
+- As an unregistered user, I want to see a prompt for adding albums in a sidebar aligned to the left side of the page.
+- I would like to be able to click on an album to view its details.
+
+**When I visit the details page of an album:**
+- I would like to be able to see the album's cover image, title, artist name, release year, number of songs, duration, and song list.
+- I would like to be able to see the title, artist, like button (if I am a registered user), and duration of each song in the album as a row in a table below the album's details.
+- I would like to be able to play any song in an album from the album's details page.
+
+### 📤 Adding Albums
+**As a registered user, I want to be able to add albums to the platform.**
+
+**When I visit the homepage:**
+- I would like to see a sidebar aligned to the left side of the page that allows me to click a button to add an album.
+- When I click this button, a modal will open.
+
+**When I open the add album modal:**
+- I would like to be able to enter a title, cover image URL, and release year for my album.
+- Upon submitting, I would like the album to appear in the list of all available albums, and I would like to be redirected to the album's details page.
+
+**When I enter invalid data while uploading:**
+- I would like the website to inform me of any validation errors (e.g., missing title, unsupported file type).
+- I would like my entries to remain populated in the form so I don't have to re-enter them.
+
+### ✏️ Editing Albums
+**As a registered user, I want to be able to edit my albums.**
+
+**When I visit the details page of one of my albums:**
+- I would like to see a menu button below my album's cover image that opens a dropdown menu with an option to edit my album.
+- When I click the option to edit my album, a modal will open.
+- I would like to be able to edit the album's title, cover image, and release year.
+- After updating, I would like my changes to immediately reflect in my album list.
+
+**When I enter invalid data while editing:**
+- I would like the website to inform me of any validation errors.
+- I would like my entries to remain populated in the form so I don't have to re-enter them.
 
 ### ➕ Adding Songs to an Album
-**As a registered and logged-in user, I want to be able to add songs to an album I created.**  
+**As a registered user, I want to be able to add songs to an album I created.**
 
-**When I visit my album management page:**
-- I would like to see an "Add Songs" button on my albums.
-- I would like to be able to select songs from my uploaded list and add them to an album.
+**When I visit the details page of one of my albums:**
+- Under the last song in my album, I would like to see a dropdown menu that contains a list of all my uploaded songs that are not already in my album.
+- When I select a song in this list, that song is added to my album.
 - After adding a song, I expect the album to update in real-time.
-- So that I can curate collections of my music.
 
 ### ❌ Removing Songs from an Album
-**As a registered and logged-in user, I want to be able to remove songs from my albums.**  
+**As a registered user, I want to be able to remove songs from my albums.**
 
-**When I visit my album details page:**
-- I would like to see a remove button next to each song in my album.
-- Once removed, the song should no longer be part of the album, but should still exist in my uploaded songs list.
-- So that I can reorganize my albums easily.
+**When I visit the details page of one of my albums:**
+- I would like to see a menu button next to each song in my album that opens a dropdown menu with an option to delete my song.
+- When I click the option to delete my song, the song should no longer be part of the album but should still exist in my uploaded songs list.
 
 ### 🗑️ Deleting Albums
-**As a registered and logged-in user, I want to be able to delete my albums.**  
+**As a registered user, I want to be able to delete my albums.**
 
-**When I visit my album management page:**
-- I would like to see a delete button next to each album.
+**When I visit the details page of one of my albums:**
+- I would like to see a menu button below my album's cover image that opens a dropdown menu with an option to delete my album.
+- When I click the option to delete my album, a modal will open.
 - The system should ask for confirmation before deletion.
-- Once deleted, the album should be removed from my list and from the platform.
-- So that I can keep my profile organized.
+- I would like the website to ask for confirmation before I delete my album.
+- Once deleted, I expect the album to be removed from my list and from the platform.
 
 ## ❤️ Likes
 
-### 👀 Viewing Likes on a Song
-**As a registered or unregistered user, I want to be able to see the number of likes on a song.**  
-
-**When I browse songs:**
-- I would like to see a like count displayed for each song.
-- When I click on a song, I would like to see the number of likes on the song (if available).
-- So that I can discover popular music.
-
 ### 👍 Liking a Song
-**As a registered and logged-in user, I want to be able to like songs.**  
+**As a registered user, I want to be able to like songs.**  
 
-**When I am browsing songs or viewing a song page:**
-- I would like to see a like button next to each song.
-- When I click the button, it should update instantly to show that I liked the song.
-- The like count should increase in real-time.
-- So that I can save and support my favorite music.
+**When I visit the details page of a song or an album:**
+- I would like to see a like button in between a song's artist name and duration in the table listing the song/album's songs.
+- The like button should be colored to reflect that the song(s) has/have not been liked.
+- When I click the like button of a song I have not liked, it should change color instantly to reflect that I liked the song.
 
 ### 👎 Unliking a Song
-**As a registered and logged-in user, I want to be able to unlike songs I previously liked.**  
+**As a registered user, I want to be able to unlike songs I have previously liked.**  
 
-**When I am browsing my liked songs or a song page:**
-- I would like to see an unlike button on songs I have liked.
-- When I click it, it should update instantly to reflect that I unliked the song.
-- The like count should decrease in real-time.
-- So that I can manage my music preferences easily.
+**When I visit the details page of a song I have liked or an album with songs I have liked:**
+- I would like to see a like button in between a song's artist name and duration in the table listing the song/album's songs.
+- The like button should be colored to reflect that the song(s) has/have been liked.
+- When I click the like button of a song I have liked, it should change color instantly to reflect that I unliked the song.
 
 ## 📂 Playlists
 
 ### 🔍 Viewing Playlists
-**As a registered and logged-in user, I want to be able to see all of my playlists.**  
+**As a registered user, I want to be able to see all of my playlists.**
 
-**When I visit my playlists page:**
-- I would like to see a list of my created playlists with their names and song counts.
-- I would like to be able to click on a playlist to see its songs.
-- So that I can easily manage my curated collections.
+**When I visit the homepage:**
+- As a registered user, I want to see my library of playlists in a sidebar aligned to the left side of the page.
+- The sidebar will include the cover image and title for each playlist in my library.
+- The first playlist I see will always be "Liked songs"
+- I would like to be able to click on a playlist to view its details.
+- As an unregistered user, I want to see a prompt for creating playlists in a sidebar aligned to the left side of the page.
+- I would like to be able to click on a playlist to view its details.
+
+**When I visit the details page of a playlist:**
+- I would like to be able to see the playlist's cover image, title, owner username, number of songs, and duration near the top of the page.
+- I would like to be able to see the title, artist, album, like button (if I am a registered user), and duration of each song in the playlist as a row in a table below the playlist's details.
+- I would like to be able to play any song in a playlist from the playlist's details page.
+
+### 📤 Adding Playlists
+**As a registered user, I want to be able to add playlists to the platform.**
+
+**When I visit the homepage:**
+- I would like to see a sidebar aligned to the left side of the page that allows me to click a button to create a playlist.
+- When I click this button, a modal will open.
+
+**When I open the create playlist modal:**
+- I would like to be able to enter a title, description, and cover image URL for my playlist.
+- Upon submitting, I would like the playlist to appear in my list of playlists, and I would like to be redirected to the album's details page.
+
+**When I enter invalid data while uploading:**
+- I would like the website to inform me of any validation errors (e.g., missing title, unsupported file type).
+- I would like my entries to remain populated in the form so I don't have to re-enter them.
+
+### ✏️ Editing Playlists
+**As a registered user, I want to be able to edit my playlists.**
+
+**When I visit the details page of one of my playlists:**
+- I would like to see a menu button below my album's cover image that opens a dropdown menu with an option to edit my album.
+- When I click the option to edit my album, a modal will open.
+- I would like to be able to edit the album's title, cover image, and release year.
+- After updating, I would like my changes to immediately reflect in my album list.
+
+**When I enter invalid data while editing:**
+- I would like the website to inform me of any validation errors.
+- I would like my entries to remain populated in the form so I don't have to re-enter them.
 
 ### ➕ Adding a Song to a Playlist
-**As a registered and logged-in user, I want to be able to add songs to my playlists.**  
+**As a registered user, I want to be able to add songs to my playlists.**  
 
-**When I am browsing songs or viewing a playlist:**
-- I would like to see an "Add to Playlist" button.
-- When I click it, I want to select which playlist to add the song to.
-- Once added, the playlist should update in real-time.
-- So that I can build my own music collections.
+**When I visit the details page of a song or album: or viewing a playlist:**
+- I would like to see a menu button next to each song that opens a dropdown menu with an option to add the song to one of my playlists.
+- When I click the option to add the song to one of my playlists, a modal will open.
+- Once a song is added, the playlist should update in real-time.
+
+**When I open the add to playlist modal:**
+- I would like to see a dropdown menu that contains a list of all of my playlists.
+- I can select a playlist in this list to which the song will be added.
+- Upon submitting, I would like the song to immediately appear in the playlist I selected.
 
 ### ❌ Removing a Song from a Playlist
 **As a registered and logged-in user, I want to be able to remove songs from my playlists.**  
