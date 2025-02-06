@@ -42,4 +42,5 @@ _Please note: users are not 1 of your 4 features, but are required for the proje
 
 * Logged in users are directed to their profile page which displays their playlists
 * Logged in users can search for songs to add to their playlists from the playlist's page
-* Users can search for songs from a search bar in the navigation bar 
+* Users can search for songs from a search bar in the navigation bar
+* Users can view the total number of likes a song has
