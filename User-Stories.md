@@ -105,7 +105,7 @@
 - When I select a song in this list, that song is added to my album.
 - After adding a song, I expect the album to update in real-time.
 
-### ❌ Removing Songs from an Album
+### ❌ Removing Songs From an Album
 **As a registered user, I want to be able to remove songs from my albums.**
 
 **When I visit the details page of one of my albums:**
@@ -198,7 +198,7 @@
 - I would like to see a dropdown menu that contains a list of all of my playlists that do not include this song.
 - Upon submission, I would like the song to immediately appear in the playlist I selected.
 
-### ❌ Removing a Song from a Playlist
+### ❌ Removing a Song From a Playlist
 **As a registered and logged-in user, I want to be able to remove songs from my playlists.**  
 
 **When I visit the details page of one of my playlists:**
