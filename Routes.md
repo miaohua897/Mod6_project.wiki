@@ -55,19 +55,23 @@ These routes are for managing playlists:
 
 - **GET** `/api/playlists`
   - Description: Get all playlists of the logged-in user
-  - Data to Serve: List of playlists (id, name, songIds, userId)
+  - Data to Serve: List of playlists (id, user_id, name, description, image_url, songs)
 
 - **POST** `/api/playlists`
   - Description: Create a new playlist
-  - Data to Serve: New playlist data (id, name, songIds, userId)
+  - Data to Serve: New playlist data (id, user_id, name, description, image_url)
 
-- **POST** `/api/playlists/:id/songs`
+- **GET** `/api/playlists/:id`
+  - Description: Get a playlist (only for logged-in user)
+  - Data to Serve: Playlist data (id, user_id, name, description, image_url, songs)
+
+- **POST** `/api/playlists/:id/songs/:song_id`
   - Description: Add a song to a playlist
-  - Data to Serve: Updated playlist data (id, songIds)
+  - Data to Serve: Updated playlist data (id, user_id, name, description, image_url, songs)
 
-- **DELETE** `/api/playlists/:id/songs`
+- **DELETE** `/api/playlists/:id/songs/:song_id`
   - Description: Remove a song from a playlist
-  - Data to Serve: Updated playlist data (id, songIds)
+  - Data to Serve: Updated playlist data (id, user_id, name, description, image_url, songs)
 
 ---
 
