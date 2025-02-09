@@ -63,11 +63,11 @@ These routes are for managing albums:
   - Description: Delete an album (only for logged-in users)
   - Data to Serve: Status (success or error)
 
-- **POST** `/api/albums/:album_id/songs`
+- **POST** `/api/albums/:album_id/songs/:song_id`
   - Description: Add a song to an album (only for logged-in users)
   - Data to Serve: Updated album data (id, user_id, title, image_url, release_year, song_ids)
 
-- **DELETE** `/api/albums/:album_id/songs`
+- **DELETE** `/api/albums/:album_id/songs/:song_id`
   - Description: Remove a song from an album (only for logged-in users)
   - Data to Serve: Updated album data (id, user_id, title, image_url, release_year, song_ids)
 
