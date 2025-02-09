@@ -88,11 +88,11 @@ These routes are for managing playlists:
   - Description: Update a playlist (only for logged-in users)
   - Data to Serve: Updated playlist data (id, user_id, name, description, image_url, song_ids)
 
-- **POST** `/api/playlists/:id/songs/:song_id`
+- **POST** `/api/playlists/:playlist_id/songs/:song_id`
   - Description: Add a song to a playlist (only for logged-in users)
   - Data to Serve: Updated playlist data (id, user_id, name, description, image_url, song_ids)
 
-- **DELETE** `/api/playlists/:id/songs/:song_id`
+- **DELETE** `/api/playlists/:playlist_id/songs/:song_id`
   - Description: Remove a song from a playlist (only for logged-in users)
   - Data to Serve: Status (success or error)
 
