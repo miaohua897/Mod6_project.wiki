@@ -112,7 +112,7 @@ These routes are for managing playlists:
 ## 6. Likes Routes
 These routes are for liking/unliking songs:
 
-- **GET** `/api/likes`
+- [DEPRECATED] **GET** `/api/likes`
   - Description: Get all liked songs of the logged-in user (only for logged-in users)
   - Data to Serve: List of liked songs (song_ids)
 
