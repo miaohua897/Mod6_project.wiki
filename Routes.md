@@ -120,6 +120,6 @@ These routes are for liking/unliking songs:
   - Description: Like a song (only for logged-in users)
   - Data to Serve: New like data (user_id, song_id)
 
-- **DELETE** `/api/likes`
+- **DELETE** `/api/likes/:song_id`
   - Description: Unlike a song (only for logged-in users)
   - Data to Serve: Status (success or error)
