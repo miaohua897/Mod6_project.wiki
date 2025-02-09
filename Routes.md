@@ -1,6 +1,6 @@
 # API Routes
 
-## 1. User Routes
+## 1. Auth Routes
 These routes are for managing the current user:
 
 - **GET** `/api/auth`
@@ -23,7 +23,18 @@ These routes are for managing the current user:
   - Description: Returns unauthorized JSON when flask-login authentication fails
   - Data to Serve: Error with message "Unauthorized"
 
-## 2. Songs Routes
+## 2. User Routes
+These routes are for managing users:
+
+- **GET** `/api/users`
+  - Description: Get all users
+  - Data to Serve: List of users (id, username, email, artist_name)
+
+- **GET** `/api/users/:user_id`
+  - Description: Get a user by id
+  - Data to Serve: User data (id, username, email, artist_name)
+
+## 3. Songs Routes
 These routes are for managing songs:
 
 - **GET** `/api/songs`
@@ -44,7 +55,7 @@ These routes are for managing songs:
 
 ---
 
-## 3. Albums Routes
+## 4. Albums Routes
 These routes are for managing albums:
 
 - **GET** `/api/albums`
@@ -73,7 +84,7 @@ These routes are for managing albums:
 
 ---
 
-## 4. Playlists Routes
+## 5. Playlists Routes
 These routes are for managing playlists:
 
 - **GET** `/api/playlists`
@@ -98,7 +109,7 @@ These routes are for managing playlists:
 
 ---
 
-## 5. Likes Routes
+## 6. Likes Routes
 These routes are for liking/unliking songs:
 
 - **GET** `/api/likes`
