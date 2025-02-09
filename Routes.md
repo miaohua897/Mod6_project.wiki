@@ -34,11 +34,11 @@ These routes are for managing songs:
   - Description: Upload a new song
   - Data to Serve: New song data (id, user_id, title, audio_url, duration, lyrics, genre, release_year, image_url)
 
-- **PUT** `/api/songs/:id`
+- **PUT** `/api/songs/:song_id`
   - Description: Update a song (only for logged-in users)
   - Data to Serve: Updated song data (id, user_id, title, audio_url, duration, lyrics, genre, release_year, image_url)
 
-- **DELETE** `/api/songs/:id`
+- **DELETE** `/api/songs/:song_id`
   - Description: Delete a song (only for logged-in users)
   - Data to Serve: Status (success or error)
 
@@ -55,19 +55,19 @@ These routes are for managing albums:
   - Description: Create a new album (only for logged-in users)
   - Data to Serve: New album data (id, user_id, title, image_url, release_year)
 
-- **PUT** `/api/albums/:id`
+- **PUT** `/api/albums/:album_id`
   - Description: Update an album (only for logged-in users)
   - Data to Serve: Updated album data (id, user_id, title, image_url, release_year, song_ids)
 
-- **DELETE** `/api/albums/:id`
+- **DELETE** `/api/albums/:album_id`
   - Description: Delete an album (only for logged-in users)
   - Data to Serve: Status (success or error)
 
-- **POST** `/api/albums/:id/songs`
+- **POST** `/api/albums/:album_id/songs`
   - Description: Add a song to an album (only for logged-in users)
   - Data to Serve: Updated album data (id, user_id, title, image_url, release_year, song_ids)
 
-- **DELETE** `/api/albums/:id/songs`
+- **DELETE** `/api/albums/:album_id/songs`
   - Description: Remove a song from an album (only for logged-in users)
   - Data to Serve: Updated album data (id, user_id, title, image_url, release_year, song_ids)
 
@@ -84,7 +84,7 @@ These routes are for managing playlists:
   - Description: Create a new playlist (only for logged-in users)
   - Data to Serve: New playlist data (id, user_id, name, description, image_url)
 
-- **PUT** `/api/playlists/:id`
+- **PUT** `/api/playlists/:playlist_id`
   - Description: Update a playlist (only for logged-in users)
   - Data to Serve: Updated playlist data (id, user_id, name, description, image_url, song_ids)
 
