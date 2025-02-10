@@ -116,7 +116,7 @@ These routes are for liking/unliking songs:
   - Description: Get all liked songs of the logged-in user (only for logged-in users)
   - Data to Serve: List of liked songs (song_ids)
 
-- **POST** `/api/likes`
+- **POST** `/api/likes/:song_id`
   - Description: Like a song (only for logged-in users)
   - Data to Serve: New like data (user_id, song_id)
 
